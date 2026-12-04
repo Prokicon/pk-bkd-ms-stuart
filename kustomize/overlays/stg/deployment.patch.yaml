@@ -24,7 +24,7 @@ spec:
           imagePullPolicy: Always
           env:
             - name: ENVIRONMENT
-              value: staging
+              value: production
             - name: REDIS_HOST
               value: redis.infra.svc.cluster.local
             - name: REDIS_PORT
